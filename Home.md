@@ -25,4 +25,5 @@ More details on add-on development for mobile could be found [here](https://deve
 New Doorhanger
 ===============
 Now all the memory options have come to android in the doorhanger.
+
 ![freeMemory Doorhanger](http://i.imgur.com/OzUWo1z.png)
