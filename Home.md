@@ -21,3 +21,8 @@ The major thing to do while making an add-on work on desktop browser as well as 
 More details on add-on development for mobile could be found [here](https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials/Mobile_development).
 
 ![freeMemory in Fennec](https://pbs.twimg.com/media/BmQxYu4CEAAa4Qp.png)
+
+New Doorhanger
+===============
+Now all the memory options have come to android in the doorhanger.
+![freeMemory Doorhanger](http://i.imgur.com/OzUWo1z.png)
